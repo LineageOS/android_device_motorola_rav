@@ -28,6 +28,9 @@ PRODUCT_PACKAGES += \
     ServiceWifiRes-XT2045-3-Overlay \
     SystemUIRes-Rav-Overlay
 
+DEVICE_PACKAGE_OVERLAYS += \
+    $(LOCAL_PATH)/overlay-lineage
+
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
