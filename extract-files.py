@@ -35,6 +35,7 @@ module = ExtractUtilsModule(
     namespace_imports=namespace_imports,
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
+    add_generated_carriersettings=True,
 )
 
 if __name__ == '__main__':
